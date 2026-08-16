@@ -1,6 +1,4 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=ffffff&height=100&section=header&text=Hi,%20I'm%20Umar%20Farooq!%20👋&fontSize=50&fontAlignY=50" alt="Hi, I'm Umar Farooq!" />
-</div>
+<h1 align="center">Hi, I'm Umar Farooq! 👋</h1>
 <h3 align="center">💡 Agile Project Manager | 💻 Full-Stack Developer | 🔥 PHP-Laravel Expert | 🧠 AI Enthusiast</h3>
 
 <p align="center">
