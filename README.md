@@ -68,6 +68,11 @@
 
 </div>
 
+<div align="center">
+  <a href="https://daily.dev/umartechtalks">
+    <img src="https://api.daily.dev/devcards/v2/sYGd0F4ijlfbqRkh1sSat.png?r=8kx&type=wide" width="350" alt="Umar FarooQ's Dev Card"/>
+  </a>
+</div>
 
 ---
 
