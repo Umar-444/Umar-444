@@ -18,6 +18,7 @@
 
 📌 **Professional**  
 🏢 **Currently Working At:** [WorldWebTree](https://worldwebtree.com)  
+🌐 **Personal Website:** [itsumarfarooq.com](https://itsumarfarooq.com)  
 💼 **Role:** Full-Stack Developer & Problem Solver  
 🌱 **Currently Learning:** Next.js Advanced Patterns  
 
@@ -35,6 +36,9 @@
 
 ### 🌐 Let's Connect:
 <p align="center">
+  <a href="https://itsumarfarooq.com" target="_blank">
+    <img src="https://img.shields.io/badge/-Website-185CFF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/>
+  </a>
   <a href="https://linkedin.com/in/umar444" target="_blank">
     <img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
@@ -60,11 +64,11 @@
 |:----------------:|:---------------:|:----------------:|:--------------:|:----------------:|
 | ![Next.js](https://img.shields.io/badge/-Next.js-000?&logo=nextdotjs) | ![PHP](https://img.shields.io/badge/-PHP-000?&logo=php) | ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-000?&logo=postgresql) | ![Git](https://img.shields.io/badge/-Git-000?&logo=Git) | ![AWS](https://img.shields.io/badge/-AWS-000?&logo=Amazon-AWS) |
 | ![React](https://img.shields.io/badge/-React-000?&logo=React) | ![Laravel](https://img.shields.io/badge/-Laravel-000?&logo=laravel) | ![MySQL](https://img.shields.io/badge/-MySQL-000?&logo=MySQL) | ![GitHub](https://img.shields.io/badge/-GitHub-000?&logo=GitHub) | ![Firebase](https://img.shields.io/badge/-Firebase-000?&logo=Firebase) |
-| ![Tailwind CSS](https://img.shields.io/badge/-Tailwind_CSS-000?&logo=tailwind-css) | ![Python](https://img.shields.io/badge/-Python-000?&logo=Python) | ![MongoDB](https://img.shields.io/badge/-MongoDB-000?&logo=mongodb) | ![Postman](https://img.shields.io/badge/-Postman-000?&logo=postman) | ![Vercel](https://img.shields.io/badge/-Vercel-000?&logo=Vercel) |
+| ![Tailwind CSS](https://img.shields.io/badge/-Tailwind_CSS-000?&logo=tailwind-css) | ![Python](https://img.shields.io/badge/-Python-000?&logo=Python) | ![MongoDB](https://img.shields.io/badge/-MongoDB-000?&logo=MongoDB) | ![Postman](https://img.shields.io/badge/-Postman-000?&logo=postman) | ![Vercel](https://img.shields.io/badge/-Vercel-000?&logo=Vercel) |
 | ![HTML5](https://img.shields.io/badge/-HTML5-000?&logo=html5) | ![Django](https://img.shields.io/badge/-Django-000?&logo=django) | ![ERPNext](https://img.shields.io/badge/-ERPNext-000?&logo=erpnext) | ![Jira](https://img.shields.io/badge/-Jira-000?&logo=Jira) | ![Netlify](https://img.shields.io/badge/-Netlify-000?&logo=Netlify) |
 | ![CSS3](https://img.shields.io/badge/-CSS3-000?&logo=css3) | ![Node.js](https://img.shields.io/badge/-Node.js-000?&logo=node.js) |  | ![Trello](https://img.shields.io/badge/-Trello-000?&logo=Trello) | ![Docker](https://img.shields.io/badge/-Docker-000?&logo=Docker) |
 | ![Bootstrap](https://img.shields.io/badge/-Bootstrap-000?&logo=bootstrap) |  |  | ![OpenAI](https://img.shields.io/badge/-OpenAI-000?&logo=openai) | ![Kubernetes](https://img.shields.io/badge/-Kubernetes-000?&logo=Kubernetes) |
-|  |  |  | ![Figma](https://img.shields.io/badge/-Figma-000?&logo=Figma) | ![Canva](https://img.shields.io/badge/-Canva-000?&logo=canva) |
+|  |  |  | ![Figma](https://img.shields.io/badge/-Figma-000?&logo=Figma) | ![Canva](https://img.shields.io/badge/-Canva-000?&logo=Canva) |
 
 </div>
 
