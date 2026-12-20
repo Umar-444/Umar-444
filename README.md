@@ -1,13 +1,14 @@
 <h1 align="center">Hi, I'm Umar Farooq! 👋</h1>
-<h3 align="center">💡 Agile Project Manager | 💻 Full-Stack Developer | 🔥 PHP-Laravel Expert | 🧠 AI Enthusiast</h3>
+<h3 align="center">💻 Senior Software Engineer & AI Engineer | 🏢 Founder & CEO of WorldWebTree | 📍 Riyadh, Saudi Arabia</h3>
+<p align="center">Laravel & custom ERP · Laravel Rust · AI chatbots & AI agents · Next.js</p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=umar-444&label=Profile%20views&color=0e75b6&style=flat" alt="umar-444" />  
   <a href="https://github.com/Umar-444?tab=followers">
     <img src="https://img.shields.io/github/followers/Umar-444?label=Follow&style=social&color=blue" alt="GitHub Followers">
   </a>
-  <a href="https://twitter.com/umar_444__">
-    <img src="https://img.shields.io/twitter/follow/umar_444__?style=social" alt="Twitter Follow">
+  <a href="https://x.com/Umartechtalks">
+    <img src="https://img.shields.io/twitter/follow/Umartechtalks?style=social" alt="Twitter Follow">
   </a>
 </p>
 
@@ -17,9 +18,10 @@
 
 
 📌 **Professional**  
-🏢 **Currently Working At:** [WorldWebTree](https://worldwebtree.com)  
+🏢 **Founder & CEO:** [WorldWebTree](https://worldwebtree.com), a remotely managed software and AI engineering company  
+📍 **Based in:** Riyadh, Saudi Arabia  
 🌐 **Personal Website:** [itsumarfarooq.com](https://itsumarfarooq.com)  
-💼 **Role:** Full-Stack Developer & Problem Solver  
+💼 **Role:** Senior Software Engineer & AI Engineer  
 🌱 **Currently Learning:** Next.js Advanced Patterns  
 
 📬 **Contact Me**  
@@ -42,7 +44,7 @@
   <a href="https://linkedin.com/in/umar444" target="_blank">
     <img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="https://twitter.com/umar_444__" target="_blank">
+  <a href="https://x.com/Umartechtalks" target="_blank">
     <img src="https://img.shields.io/badge/-Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter"/>
   </a>
   <a href="https://www.fiverr.com/worldwebtree" target="_blank">
@@ -74,7 +76,7 @@
 
 <div align="center">
   <a href="https://daily.dev/umartechtalks">
-    <img src="https://api.daily.dev/devcards/v2/sYGd0F4ijlfbqRkh1sSat.png?r=8kx&type=wide" width="350" alt="Umar FarooQ's Dev Card"/>
+    <img src="https://api.daily.dev/devcards/v2/sYGd0F4ijlfbqRkh1sSat.png?r=8kx&type=wide" width="350" alt="Umar Farooq's Dev Card"/>
   </a>
 </div>
 
